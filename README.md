@@ -2,6 +2,8 @@
 
 [![GovGazette MCP server quality and maintenance on Glama](https://glama.ai/mcp/servers/mooshee/govgazette-mcp/badges/score.svg)](https://glama.ai/mcp/servers/mooshee/govgazette-mcp)
 [![GovGazette on Smithery](https://smithery.ai/badge/daniel-hallman/govgazette)](https://smithery.ai/servers/daniel-hallman/govgazette)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mooshee-govgazette-mcp-fb78831b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mooshee-govgazette-mcp-fb78831b)
+
 
 <!-- mcp-name: io.github.mooshee/govgazette -->
 
